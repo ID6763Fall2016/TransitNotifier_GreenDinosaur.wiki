@@ -40,9 +40,8 @@ Default is Demo Mode (set with the DEMO_MODE macro in server_FULL.js) and you sh
 * Gray spray paint
 * Black spray paint
 * Red spray paint
-* Tracing paper
+* Vellum
 * Fine tip sharpie
-* Paper
 * Hot glue
 * Spray adhesive
 
@@ -57,11 +56,11 @@ Default is Demo Mode (set with the DEMO_MODE macro in server_FULL.js) and you sh
 8. Spray paint the bottom of the acrylic bricks red. 
 9. Once the bricks have dried, take a sharpie and color in the back side. This will ensure that the black color fills in the gaps and make the bricks look like they were colored differently. 
 10. Using the spray adhesive, glue the inner layer to the bottom piece. Then, glue the second inner layer to the top of this stack.
-11. Cut out a strip of trace paper to fit over the light tiles. Glue the trace paper over the light tile holes.
+11. Cut out a strip of vellum to fit over the light tiles. Glue the vellum over the light tile holes.
 12. Hot glue the curb piece on top as indicated in the overall plan. 
 13. Hot glue the bricks to the top layer. 
 14. Hot glue the concrete slabs to the top layer. Be sure to carefully place them as indicated.
-15. Cut out a piece of paper that measures the same size as a light tile. Write “Trolley” on it and glue it into the first light tile hole. 
+15. Cut out a piece of vellum that measures the same size as a light tile. Write “Trolley” on it and glue it into the first light tile hole. 
 16. Using a fine tip sharpie, write “1”, “2”, … all the way up to “9” and then “>10” on the trace paper that is covering the remaining light tile holes. 
 17. Hot glue the two silhouette pieces together. Then, glue silhouette so that it is upright near the “Trolley” tile. 
 18. Hot glue the platform pieces to create a structure for the overall model. 
