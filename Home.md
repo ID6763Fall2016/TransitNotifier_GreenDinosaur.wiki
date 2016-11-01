@@ -32,8 +32,8 @@ Then program the ESP8266-12E board with the Arduino IDE and then start the Seria
 
 Default is Demo Mode (set with the DEMO_MODE macro in server_FULL.js) and you should see the DotStar LEDs gradually turning on every 1.2 seconds.
 
-#Model
-Materials
+#Model Fabrication
+### Materials
 * 1/16” chipboard
 * 1/16” clear acrylic 
 * White spray paint
@@ -46,7 +46,7 @@ Materials
 * Hot glue
 * Spray adhesive
 
-Instructions
+### Instructions
 1. Laser cut bottom piece and the two inner layers on 1/16” chipboard. 
 2. Laser cut the concrete slabs and the curb on 1/16” chipboard. Be sure to label the backside of the concrete slabs. 
 3. Laser cut the two silhouette pieces on 1/16” chipboard. 
@@ -64,3 +64,4 @@ Instructions
 15. Cut out a piece of paper that measures the same size as a light tile. Write “Trolley” on it and glue it into the first light tile hole. 
 16. Using a fine tip sharpie, write “1”, “2”, … all the way up to “9” and then “>10” on the trace paper that is covering the remaining light tile holes. 
 17. Hot glue the two silhouette pieces together. Then, glue silhouette so that it is upright near the “Trolley” tile. 
+18. Hot glue the platform pieces to create a structure for the overall model. 
