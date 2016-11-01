@@ -65,3 +65,4 @@ Default is Demo Mode (set with the DEMO_MODE macro in server_FULL.js) and you sh
 16. Using a fine tip sharpie, write “1”, “2”, … all the way up to “9” and then “>10” on the trace paper that is covering the remaining light tile holes. 
 17. Hot glue the two silhouette pieces together. Then, glue silhouette so that it is upright near the “Trolley” tile. 
 18. Hot glue the platform pieces to create a structure for the overall model. 
+19. Tape the DotStar strip to the underside of the model so that they light up the transit light tiles. 
